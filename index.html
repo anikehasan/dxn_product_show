@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DXN Products | Grow With CA Team</title>
+  <meta name="description" content="DXN product দেখুন, পছন্দের product বেছে WhatsApp এ সরাসরি order করুন।" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <div class="wrap">
+      <p class="hero-brand" id="shopName"></p>
+      <h1>পছন্দের product বেছে নিন,<br />order যাবে সরাসরি WhatsApp এ।</h1>
+      <p class="hero-sub">Product এর পাশে + চাপুন, নিচে মোট হিসাব দেখুন, তারপর Order Confirm করুন।</p>
+      <a class="btn btn-light" href="#products">Product দেখুন</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="products" class="wrap section">
+      <h2>আমাদের Product</h2>
+      <div id="productGrid" class="grid"></div>
+    </section>
+
+    <section id="order" class="wrap section">
+      <h2>আপনার Order</h2>
+
+      <div class="order-layout">
+        <div class="panel">
+          <h3>Cart</h3>
+          <div id="cartItems" class="cart-items"></div>
+          <dl class="totals" id="totals"></dl>
+        </div>
+
+        <div class="panel">
+          <h3>আপনার তথ্য</h3>
+          <label for="custName">নাম</label>
+          <input id="custName" type="text" autocomplete="name" placeholder="আপনার পূর্ণ নাম" />
+
+          <label for="custPhone">মোবাইল নম্বর</label>
+          <input id="custPhone" type="tel" autocomplete="tel" inputmode="numeric" placeholder="01XXXXXXXXX" />
+
+          <label for="custAddress">ডেলিভারি ঠিকানা</label>
+          <textarea id="custAddress" rows="3" autocomplete="street-address" placeholder="বাসা/রোড, এলাকা, জেলা"></textarea>
+
+          <p id="formError" class="error" role="alert" hidden></p>
+
+          <button id="confirmBtn" class="btn btn-primary btn-block" type="button">Order Confirm করুন</button>
+          <p class="note">বাটনে চাপলে WhatsApp খুলবে। সেখানে শুধু <strong>Send</strong> চাপলেই order পৌঁছে যাবে।</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p id="footerName"></p>
+    </div>
+  </footer>
+
+  <!-- নিচের sticky bar: cart এ কিছু থাকলে দেখাবে -->
+  <a id="stickyBar" class="sticky-bar" href="#order" hidden>
+    <span id="stickyInfo"></span>
+    <span class="sticky-cta">Order এ যান</span>
+  </a>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
