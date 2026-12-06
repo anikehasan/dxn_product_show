@@ -57,6 +57,32 @@ const products = [
   { id: 3, code: "HF235", category: "Health Food", name: "DXN Cordyceps Powder 30 g", desc: "", dp: 2730, mrp: 3275, pv: 760, sv: 1197, image: "images/HF235.jpg" },
   { id: 28, code: "FB345", category: "Food & Beverage", name: "DXN Goji Berries", desc: "", dp: 3430, mrp: 4115, pv: 625, sv: 1150, image: "images/FB345.jpg" },
   { id: 1, code: "HF345", category: "Health Food", name: "DXN RG Powder 50 g", desc: "", dp: 3455, mrp: 4145, pv: 1070, sv: 1450, image: "images/HF345.jpg" },
+
+  // HEALTH FOOD
+  { id: 53, code: "HF093", category: "Health Food", name: "DXN Reishilium Powder 70g", desc: "", dp: 8000, mrp: 12096, pv: 1196, sv: 182.5, image: "images/HF093.jpg" },
+  { id: 54, code: "HF031", category: "Health Food", name: "DXN Spirulina Tablet 120's", desc: "", dp: 2300, mrp: 3264, pv: 260, sv: 42, image: "images/HF031.jpg" },
+  { id: 55, code: "HF038", category: "Health Food", name: "DXN Spirulina Tablet 500's", desc: "", dp: 8200, mrp: 11680, pv: 975, sv: 154.6, image: "images/HF038.jpg" },
+  { id: 57, code: "HF104", category: "Health Food", name: "DXN Mengkudu Capsule 90's", desc: "", dp: 2700, mrp: 4000, pv: 403, sv: 53.7, image: "images/HF104.jpg" },
+
+  // FOOD & BEVERAGE
+  { id: 58, code: "FB007", category: "Food & Beverage", name: "DXN Morinzhi", desc: "", dp: 2200, mrp: 2600, pv: 208, sv: 32.8, image: "images/FB007.jpg" },
+
+  // PERSONAL CARE
+  { id: 60, code: "PC007", category: "Personal Care", name: "DXN Gano Massage Oil", desc: "", dp: 1175, mrp: 1410, pv: 136.5, sv: 23, image: "images/PC007.jpg" },
+  { id: 62, code: "PC036", category: "Personal Care", name: "DXN Ganozhi Soap (Malaysian)", desc: "", dp: 420.4, mrp: 585.6, pv: 65, sv: 8, image: "images/PC046.jpg" },
+  { id: 63, code: "PC004", category: "Personal Care", name: "DXN Ganozhi Shampoo", desc: "", dp: 1350, mrp: 1945.6, pv: 156, sv: 29, image: "images/PC004.jpg" },
+  { id: 72, code: "PC014", category: "Personal Care", name: "DXN Tea Tree Cream", desc: "", dp: 750, mrp: 950, pv: 65, sv: 12.2, image: "images/PC014.jpg" },
+
+  // BEAUTY & SKIN CARE
+  { id: 73, code: "SC014", category: "Skin Care", name: "DXN Ganozhi Lipstick", desc: "", dp: 1750, mrp: 2659.2, pv: 145.6, sv: 28.1, image: "images/SC014.jpg" },
+  { id: 78, code: "SC009", category: "Skin Care", name: "DXN Ganozhi Toner", desc: "", dp: 4800, mrp: 7200, pv: 429, sv: 82.2, image: "images/SC009.jpg" },
+  { id: 79, code: "SC010", category: "Skin Care", name: "DXN Ganozhi Moisturizing Micro Emulsion", desc: "", dp: 7000, mrp: 10528, pv: 650, sv: 122.7, image: "images/SC010.jpg" },
+  { id: 81, code: "SC020", category: "Skin Care", name: "DXN Aloe V Cleansing Gel", desc: "", dp: 825.6, mrp: 1238.4, pv: 54.6, sv: 12.3, image: "images/SC020.jpg" },
+  { id: 84, code: "SC023", category: "Skin Care", name: "DXN Aloe V Nutricare Cream", desc: "", dp: 1174.4, mrp: 1763.2, pv: 92.3, sv: 17.7, image: "images/SC023.jpg" },
+  { id: 85, code: "SC026", category: "Skin Care", name: "DXN Ganozhi E Deep Cleansing Cream", desc: "", dp: 3800, mrp: 5760, pv: 384.8, sv: 69.5, image: "images/SC026.jpg" },
+
+
+
 ];
 
 // Sort products by DP: Low to High
