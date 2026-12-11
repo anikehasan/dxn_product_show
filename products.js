@@ -31,7 +31,7 @@ const products = [
   { id: 40, code: "PC063", category: "Personal Care", name: "DXN Ganozhi Plus Toothpaste 75g", desc: "", dp: 470, mrp: 565, pv: 85, sv: 180, image: "images/PC063.jpg" },
   { id: 30, code: "PC015", category: "Personal Care", name: "DXN Talcum Powder", desc: "", dp: 1190, mrp: 1430, pv: 225, sv: 453, image: "images/PC015.jpg" },
   { id: 37, code: "PC006", category: "Personal Care", name: "DXN Ganozhi Toothpaste 150g", desc: "", dp: 835, mrp: 1000, pv: 110, sv: 318, image: "images/PC006.jpg" },
-  { id: 50, code: "PC007", category: "Personal Care", name: "DXN Shampoo", desc: "", dp: 365, mrp: 440, pv: 65, sv: 156, image: "images/PC007.jpg" },
+  { id: 50, code: "PC0007", category: "Personal Care", name: "DXN Shampoo", desc: "", dp: 365, mrp: 440, pv: 65, sv: 156, image: "images/PC0007.jpg" },
   
   { id: 51, code: "HP015", category: "Home Care", name: "DXN Vegi Cleen", desc: "", dp: 885, mrp: 1060, pv: 170, sv: 350, image: "images/HP015.jpg" },
   { id: 12, code: "FB522", category: "Food & Beverage", name: "DXN Lingzhi Black Coffee", desc: "", dp: 990, mrp: 1190, pv: 350, sv: 424, image: "images/FB522.jpg" },
