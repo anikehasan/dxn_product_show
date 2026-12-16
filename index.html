@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DXN Products | Grow With CA Team</title>
+  <meta name="description" content="পছন্দের DXN পণ্য বেছে নিন, ডেলিভারি চার্জসহ মোট দেখুন এবং WhatsApp-এ অর্ডার করুন।" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="wrap site-nav" aria-label="প্রধান নেভিগেশন">
+      <a class="wordmark" href="#"><span class="brand-mark" aria-hidden="true">DXN</span><span id="shopName"></span></a>
+      <a class="nav-order" href="#order">আপনার অর্ডার <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <h1>পছন্দের DXN পণ্য<br />অর্ডার করুন সহজেই</h1>
+          <p>পণ্য বেছে নিন, ডেলিভারি চার্জসহ মোট দেখুন এবং WhatsApp-এ অর্ডার পাঠান।</p>
+          <a class="btn btn-light" href="#products">পণ্য দেখুন <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-image">
+          <img src="images/hero.jpg" alt="DXN-এর কফি, খাদ্য ও ব্যক্তিগত যত্নের পণ্য" width="662" height="302" fetchpriority="high" />
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="wrap section">
+      <div class="catalog-heading">
+        <h2>আমাদের পণ্য</h2>
+        <div class="catalog-filters">
+          <input id="productSearch" type="search" placeholder="পণ্যের নাম বা কোড" aria-label="পণ্যের নাম বা কোড দিয়ে খুঁজুন" />
+          <select id="categoryFilter" aria-label="পণ্যের ক্যাটাগরি">
+            <option value="">সব ক্যাটাগরি</option>
+          </select>
+        </div>
+      </div>
+      <div id="productGrid" class="grid"></div>
+      <p id="noProducts" class="empty" role="status" hidden>কোনো পণ্য পাওয়া যায়নি। অন্য নাম বা ক্যাটাগরি দিয়ে খুঁজুন।</p>
+    </section>
+
+    <section id="order" class="wrap section">
+      <h2>আপনার অর্ডার</h2>
+
+      <div class="order-layout">
+        <div class="panel">
+          <h3>অর্ডারের হিসাব</h3>
+          <div id="cartItems" class="cart-items"></div>
+          <dl class="totals" id="totals" aria-live="polite"></dl>
+        </div>
+
+        <form id="orderForm" class="panel">
+          <h3>আপনার তথ্য</h3>
+          <fieldset class="delivery">
+            <legend>ডেলিভারি এলাকা</legend>
+            <div id="deliveryOptions" class="delivery-options"></div>
+          </fieldset>
+          <label for="custName">নাম</label>
+          <input id="custName" type="text" autocomplete="name" placeholder="আপনার পূর্ণ নাম" />
+
+          <label for="custPhone">মোবাইল নম্বর</label>
+          <input id="custPhone" type="tel" autocomplete="tel" inputmode="numeric" placeholder="01XXXXXXXXX" />
+
+          <label for="custAddress">ডেলিভারি ঠিকানা</label>
+          <textarea id="custAddress" rows="3" autocomplete="street-address" placeholder="বাসা/রোড, এলাকা, জেলা"></textarea>
+
+          <p id="formError" class="error" role="alert" hidden></p>
+
+          <button id="confirmBtn" class="btn btn-primary btn-block" type="submit">WhatsApp-এ অর্ডার করুন</button>
+          <p class="note">WhatsApp খুললে <strong>Send</strong> চাপুন।</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p id="footerName"></p>
+    </div>
+  </footer>
+
+  <!-- নিচের sticky bar: cart এ কিছু থাকলে দেখাবে -->
+  <a id="stickyBar" class="sticky-bar" href="#order" hidden>
+    <span class="wrap sticky-inner">
+      <span id="stickyInfo"></span>
+      <span class="sticky-cta">অর্ডারে যান <span aria-hidden="true">→</span></span>
+    </span>
+  </a>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
